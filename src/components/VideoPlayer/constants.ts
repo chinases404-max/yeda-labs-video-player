@@ -1,0 +1,44 @@
+import { Chapter } from "./types";
+
+export const HLS_URL =
+    "https://vz-50e60d70-540.b-cdn.net/b87ac5f4-2cf0-42d1-acc8-32a89d3c71c7/playlist.m3u8";
+
+export const VIDEO_DURATION = 348;
+
+export const CHAPTERS: Chapter[] = [
+    {
+        title: "Introduction & Course Overview",
+        start: 0,
+        end: 15,
+    },
+    {
+        title: "Curiosity's Role in Critical & Creative Thinking",
+        start: 15,
+        end: 58,
+    },
+    {
+        title: "Analytical vs Creative Thinking Explained",
+        start: 58,
+        end: 117,
+    },
+    {
+        title: "Building Your Bank of Dots",
+        start: 117,
+        end: 139,
+    },
+    {
+        title: "Practical Strategies to Stay Curious",
+        start: 139,
+        end: 226,
+    },
+    {
+        title: "Benefits of Curiosity",
+        start: 226,
+        end: 313,
+    },
+    {
+        title: "Conclusion & Recap",
+        start: 313,
+        end: 348,
+    },
+];
